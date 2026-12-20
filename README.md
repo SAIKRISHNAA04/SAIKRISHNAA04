@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <img src="assets/spiderman.jpg" width="720" alt="Spider-Man" />
+</p>
+
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2600&pause=700&color=DC2626&center=true&vCenter=true&width=720&lines=Fresher+QA+Engineer;Manual+Testing+%7C+API+Testing;Python+Selenium+%7C+SQL;Swinging+into+Quality+Assurance" alt="Typing animation" />
 </p>
 
