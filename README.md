@@ -10,7 +10,7 @@ BTech Computer Science and Engineering graduate (2026) from Bharat Institute of 
 - Selenium WebDriver with Python
 - SQL, MySQL
 - HTML, CSS
-- Python (OOPs, functions, classes, objects, inheritance, encapsulation)
+- Python
 
 ## Projects
 ### Sentiment Analysis Using Transformer-Based Model
